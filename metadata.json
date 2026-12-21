@@ -1,0 +1,6 @@
+{
+  "name": "Iron Bastion",
+  "description": "A 3D tactical first-person shooter built with Three.js featuring detailed procedural PBR weapons, physical ballistics, brass ejection, destructible cover barrels, and sunlit multi-story outpost architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
